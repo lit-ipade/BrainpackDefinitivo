@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ctl7nfcdh0rge"]
+
+[sub_resource type="GDScript" id="GDScript_ywmac"]
+script/source = "extends Node
+
+var score = 0
+var monkey_focus = 0
+var lives = 3
+
+func reset():
+	score = 0
+	monkey_focus = 0
+	lives = 3
+
+func sceneCreate(scene,parent,pos = null,name = null):
+	var sceneInstance = scene.instantiate()
+	if pos:
+		sceneInstance.position = pos
+	if name:
+		sceneInstance.setName(name)
+	parent.add_child(sceneInstance)
+	return sceneInstance
+"
+
+[node name="Global" type="Node" unique_id=1605808543]
+script = SubResource("GDScript_ywmac")
