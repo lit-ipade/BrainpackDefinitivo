@@ -13,11 +13,6 @@ var x_tp
 var current_tp_game = 108
 var current_meditation
 var current_focus
-#var spanish = false
-#enum games {JURASSIC, ISLAND, BIKE} 
-#enum meditation_games {BEACH, SONG}
-#var current_game = games.ISLAND
-#var current_meditation_game = meditation_games.SONG
 #Nicollas
 
 #Piscada e concentração
