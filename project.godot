@@ -13,7 +13,9 @@ config_version=5
 config/name="BrainpackFinal"
 run/main_scene="uid://co5ob810hv88b"
 config/features=PackedStringArray("4.6", "Forward Plus")
+boot_splash/image="uid://dh8x1kruseyo5"
 config/icon="res://icon.svg"
+boot_splash/minimum_display_time=300
 
 [autoload]
 
@@ -25,6 +27,7 @@ ServerData="*uid://c6de024vhhjcp"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/mode=3
+window/stretch/mode="canvas_items"
 
 [input]
 

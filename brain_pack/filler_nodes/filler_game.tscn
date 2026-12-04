@@ -8028,6 +8028,7 @@ cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
 [node name="FillerGame" type="Node2D" unique_id=1950116937]
+scale = Vector2(1.2645684, 1.2010458)
 script = ExtResource("1_68do8")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1299291956]
