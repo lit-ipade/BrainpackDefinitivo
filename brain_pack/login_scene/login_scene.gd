@@ -40,11 +40,11 @@ func _on_Button_pressed():
 	startLogin()
 
 func _process(delta):
-	if Input.is_action_just_pressed("ui_accept"):
-		startLogin()
-	
-	if Input.is_action_just_pressed("ui_home"):
-		startGame()
+	#if Input.is_action_just_pressed("ui_accept"):
+		#startLogin()
+	#
+	#if Input.is_action_just_pressed("ui_home"):
+		#startGame()
 	
 	if loginHttpRequest.getResponse():
 		if !loginHttpRequest.logged:

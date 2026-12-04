@@ -345,7 +345,7 @@ offset_top = -2.0
 offset_right = 393.0
 offset_bottom = 69.0
 theme_override_fonts/font = SubResource("FontFile_a46fp")
-text = "V 1.2
+text = "V 0.1
 
 "
 
@@ -376,7 +376,7 @@ offset_top = 35.0
 offset_right = 393.0
 offset_bottom = 106.0
 theme_override_fonts/font = SubResource("FontFile_hduhi")
-text = "ThirdParty"
+text = "Nome do Jogo"
 
 [node name="Load" type="Node2D" parent="." unique_id=817203253]
 visible = false

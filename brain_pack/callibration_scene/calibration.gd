@@ -3,47 +3,9 @@ extends Node2D
 var focusT = 0
 
 func _ready() -> void:
-	
-	#if ServerData.current_game == ServerData.games.JURASSIC:
-		#$Jurassic.button_pressed = true
-	#if ServerData.current_game == ServerData.games.BIKE:
-		#$Bike.button_pressed = true
-	#if ServerData.current_game == ServerData.games.ISLAND:
-		#$Island.button_pressed = true
-		#
-	#if ServerData.current_meditation_game == ServerData.meditation_games.SONG:
-		#$Song.button_pressed = true
-	#if ServerData.current_meditation_game == ServerData.meditation_games.BEACH:
-		#$Beach.button_pressed = true
-	#
-	#if ServerData.spanish:
-		#$CheckBox.button_pressed = true
 	pass
 
 func _process(delta):
-	
-	
-	#if $Jurassic.button_pressed:
-		#ServerData.current_game = ServerData.games.JURASSIC
-	#if $Bike.button_pressed:
-		#ServerData.current_game = ServerData.games.BIKE
-	#if $Island.button_pressed:
-		#ServerData.current_game = ServerData.games.ISLAND
-	#
-	#if $Song.button_pressed:
-		#ServerData.current_meditation_game = ServerData.meditation_games.SONG
-	#if $Beach.button_pressed:
-		#ServerData.current_meditation_game = ServerData.meditation_games.BEACH
-	#if $Beach.button_pressed:
-		#$Beach.button_pressed = true
-	#if $Song.button_pressed:
-		#$Song.button_pressed = true
-	#
-	#if $CheckBox.button_pressed:
-		#ServerData.spanish = true
-	#else:
-		#ServerData.spanish = false
-	#ServerData
 	if ServerData.arrays:
 		$Conection.hide()
 	else:
@@ -72,8 +34,9 @@ func _process(delta):
 func _on_button_button_down():
 	ServerData.setAttention($LineEdit.text)
 	ServerData.setMeditation($LineEdit2.text)
-	get_tree().change_scene_to_file("res://start.tscn")
-
+	ServerData.in_game = true #TODO IMPORTANTE NICOLLAS
+	get_tree().change_scene_to_file("res://brain_pack/filler_nodes/filler_game.tscn") #TODO COLOCAR CAMINHO DO JOGO
+	
 func _on_config_button_pressed() -> void:
 	#$Config_button.disabled = false
 	if !$Config_button/Config.visible:

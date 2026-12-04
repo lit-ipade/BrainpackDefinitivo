@@ -1,6 +1,6 @@
-[gd_scene load_steps=19 format=3 uid="uid://drplfle1ygcwn"]
+[gd_scene format=3 uid="uid://drplfle1ygcwn"]
 
-[ext_resource type="Script" path="res://brain_pack/filler_nodes/filler_game.gd" id="1_68do8"]
+[ext_resource type="Script" uid="uid://cblunuj7ynhgq" path="res://brain_pack/filler_nodes/filler_game.gd" id="1_68do8"]
 [ext_resource type="Texture2D" uid="uid://boirf2o2iusrf" path="res://brain_pack/images/pre_assets/background.png" id="2_1hlyt"]
 [ext_resource type="Texture2D" uid="uid://befy5uanfk4wm" path="res://brain_pack/images/pre_assets/back button.svg" id="3_qd6h0"]
 [ext_resource type="Texture2D" uid="uid://bp7l1re8afad2" path="res://brain_pack/images/pre_assets/card back.svg" id="4_re572"]
@@ -11,12 +11,21 @@
 [ext_resource type="AudioStream" uid="uid://bhd8jwoaftrio" path="res://brain_pack/audio/fx/SUCCESS BEEPS Multi Echo Short 02.wav" id="9_gtlbp"]
 [ext_resource type="AudioStream" uid="uid://bavm5ekbr15ay" path="res://brain_pack/audio/fx/RETRO Jump Up Bounce Long 03.wav" id="10_xagqi"]
 
-[sub_resource type="FontFile" id="FontFile_mslwq"]
+[sub_resource type="FontFile" id="FontFile_hpk3w"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -1004,12 +1013,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_krepe"]
+[sub_resource type="FontFile" id="FontFile_tyrg3"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -1997,12 +2015,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_e5cma"]
+[sub_resource type="FontFile" id="FontFile_hqm7d"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -2990,12 +3017,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_fi40y"]
+[sub_resource type="FontFile" id="FontFile_tl3am"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -3983,12 +4019,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_yysfj"]
+[sub_resource type="FontFile" id="FontFile_xnlx3"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -4976,12 +5021,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_p0prp"]
+[sub_resource type="FontFile" id="FontFile_ma4ny"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -5969,12 +6023,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_5tew3"]
+[sub_resource type="FontFile" id="FontFile_unqwa"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -6962,12 +7025,21 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[sub_resource type="FontFile" id="FontFile_ig0e3"]
+[sub_resource type="FontFile" id="FontFile_vqklw"]
 resource_local_to_scene = true
 fallbacks = Array[Font]([ExtResource("6_xrcpf"), ExtResource("6_xrcpf")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -7955,116 +8027,116 @@ cache/0/30/0/kerning_overrides/28/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/29/0 = Vector2(0, 0)
 cache/0/30/0/kerning_overrides/30/0 = Vector2(0, 0)
 
-[node name="FillerGame" type="Node2D"]
+[node name="FillerGame" type="Node2D" unique_id=1950116937]
 script = ExtResource("1_68do8")
 
-[node name="Background" type="Sprite2D" parent="."]
+[node name="Background" type="Sprite2D" parent="." unique_id=1299291956]
 position = Vector2(509, 301.5)
 scale = Vector2(5.98837, 3.60588)
 texture = ExtResource("2_1hlyt")
 
-[node name="Button2" type="Button" parent="."]
+[node name="Button2" type="Button" parent="." unique_id=2062106924]
 offset_left = 816.0
 offset_top = 176.0
 offset_right = 929.0
 offset_bottom = 289.0
 icon = ExtResource("3_qd6h0")
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=24122161]
 offset_left = 56.0
 offset_top = 112.0
 offset_right = 314.0
 offset_bottom = 432.0
 icon = ExtResource("4_re572")
 
-[node name="Label" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label" parent="." unique_id=388983940 instance=ExtResource("5_jb4ui")]
 offset_left = 824.0
 offset_top = 304.0
 offset_right = 920.0
 offset_bottom = 341.0
-theme_override_fonts/font = SubResource("FontFile_mslwq")
+theme_override_fonts/font = SubResource("FontFile_hpk3w")
 text = "Finalizar"
 
-[node name="Label3" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label3" parent="." unique_id=455538489 instance=ExtResource("5_jb4ui")]
 offset_left = 32.0
 offset_top = 16.0
 offset_right = 128.0
 offset_bottom = 53.0
-theme_override_fonts/font = SubResource("FontFile_krepe")
+theme_override_fonts/font = SubResource("FontFile_tyrg3")
 text = "Gerar dados de jogo"
 
-[node name="Label2" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label2" parent="." unique_id=679128680 instance=ExtResource("5_jb4ui")]
 offset_left = 368.0
 offset_top = 528.0
 offset_right = 625.0
 offset_bottom = 565.0
-theme_override_fonts/font = SubResource("FontFile_e5cma")
+theme_override_fonts/font = SubResource("FontFile_hqm7d")
 text = "Sem simulação de dados"
 
-[node name="Label4" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label4" parent="." unique_id=1747099471 instance=ExtResource("5_jb4ui")]
 offset_left = 336.0
 offset_top = 128.0
 offset_right = 593.0
 offset_bottom = 165.0
-theme_override_fonts/font = SubResource("FontFile_fi40y")
+theme_override_fonts/font = SubResource("FontFile_tl3am")
 text = "Level: 0"
 
-[node name="Label5" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label5" parent="." unique_id=614638570 instance=ExtResource("5_jb4ui")]
 offset_left = 336.0
 offset_top = 168.0
 offset_right = 593.0
 offset_bottom = 205.0
-theme_override_fonts/font = SubResource("FontFile_yysfj")
+theme_override_fonts/font = SubResource("FontFile_xnlx3")
 text = "Score: 0"
 
-[node name="Label6" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label6" parent="." unique_id=1520259724 instance=ExtResource("5_jb4ui")]
 offset_left = 336.0
 offset_top = 208.0
 offset_right = 593.0
 offset_bottom = 245.0
-theme_override_fonts/font = SubResource("FontFile_p0prp")
+theme_override_fonts/font = SubResource("FontFile_ma4ny")
 text = "focus: 0"
 
-[node name="Label7" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label7" parent="." unique_id=2078012269 instance=ExtResource("5_jb4ui")]
 offset_left = 56.0
 offset_top = 440.0
 offset_right = 322.0
 offset_bottom = 477.0
-theme_override_fonts/font = SubResource("FontFile_5tew3")
+theme_override_fonts/font = SubResource("FontFile_unqwa")
 text = "Gerar dados randomicos"
 
-[node name="Label8" parent="." instance=ExtResource("5_jb4ui")]
+[node name="Label8" parent="." unique_id=1606940242 instance=ExtResource("5_jb4ui")]
 offset_left = 32.0
 offset_top = 53.0
 offset_right = 255.0
 offset_bottom = 90.0
-theme_override_fonts/font = SubResource("FontFile_ig0e3")
+theme_override_fonts/font = SubResource("FontFile_vqklw")
 text = "User: "
 
-[node name="Bar" type="Node2D" parent="."]
+[node name="Bar" type="Node2D" parent="." unique_id=1464084906]
 position = Vector2(672, 432)
 
-[node name="ColorRect" type="ColorRect" parent="Bar"]
+[node name="ColorRect" type="ColorRect" parent="Bar" unique_id=1150450365]
 offset_left = 1379.11
 offset_top = -602.373
 offset_right = 1379.11
 offset_bottom = -330.373
 color = Color(0.831373, 0.317647, 0.317647, 1)
 
-[node name="emptyBar" type="Sprite2D" parent="Bar"]
+[node name="emptyBar" type="Sprite2D" parent="Bar" unique_id=140041128]
 texture = ExtResource("7_42e1x")
 
-[node name="fullBar" type="Sprite2D" parent="Bar"]
+[node name="fullBar" type="Sprite2D" parent="Bar" unique_id=1358164581]
 position = Vector2(-252, -27)
 scale = Vector2(1e-05, 1)
 texture = ExtResource("8_kmutn")
 centered = false
 
-[node name="Blink" type="AudioStreamPlayer" parent="Bar"]
+[node name="Blink" type="AudioStreamPlayer" parent="Bar" unique_id=767130314]
 stream = ExtResource("9_gtlbp")
 pitch_scale = 2.0
 
-[node name="Think" type="AudioStreamPlayer" parent="Bar"]
+[node name="Think" type="AudioStreamPlayer" parent="Bar" unique_id=476246995]
 stream = ExtResource("10_xagqi")
 volume_db = -20.0
 pitch_scale = 8.0

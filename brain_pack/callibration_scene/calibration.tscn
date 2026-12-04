@@ -856,9 +856,9 @@ horizontal_alignment = 1
 
 [node name="button" type="Button" parent="." unique_id=339469283]
 offset_left = 632.35767
-offset_top = 317.81482
+offset_top = 425.32486
 offset_right = 1053.3617
-offset_bottom = 446.81482
+offset_bottom = 554.3248
 scale = Vector2(0.763078, 0.763078)
 icon = ExtResource("67")
 flat = true
@@ -887,6 +887,7 @@ mouse_filter = 2
 color = Color(0.101961, 0.243137, 1, 1)
 
 [node name="Config_button" type="Button" parent="." unique_id=1617955464]
+visible = false
 offset_left = 634.1377
 offset_top = 457.38925
 offset_right = 1055.1417

@@ -8,8 +8,8 @@ var score = 0
 var focusT = 0
 
 func _ready():
-	$Label8.text = "User: " +str(ServerData.currentUsedID) +" : " +str(ServerData.generateSectionID())
-	
+	#$Label8.text = "User: " +str(ServerData.currentUsedID) +" : " +str(ServerData.generateSectionID())
+	pass
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

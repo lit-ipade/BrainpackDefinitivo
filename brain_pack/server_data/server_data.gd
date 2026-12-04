@@ -214,7 +214,7 @@ func update_user_data(user_data, user, focusTime, unfocusTime, focusBits, unfocu
 	user_data["score_total"] = int(totalScore) if totalScore != null else 0
 	user_data["level_final"] = int(lastLevel) if lastLevel != null else 0
 	user_data["finalizado"] = int(finished) if finished != null else 0
-	user_data["tp_jogo"] = x_tp
+	user_data["tp_jogo"] = 404
 	
 	user_data["data_iccs"] = []
 	for x in iccData.size():
